@@ -1,0 +1,1 @@
+![image](https://github.com/Zertyr/BadProjectAI/assets/14902820/41fe7c57-06cc-4615-bc5e-3151b62d2d49)
