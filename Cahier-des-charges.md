@@ -15,13 +15,12 @@ Le projet "BadProjectAI" vise à développer une application web utilisant le fr
 
 **3. Fonctionnalités principales**
 
+**A déterminer le besoin**
 **3.1. Interface Utilisateur**
 
 - Authentification des utilisateurs (inscription, connexion).
 - Interface de chat conviviale permettant aux utilisateurs de saisir et d'envoyer des messages.
 - Affichage en temps réel des messages envoyés par les utilisateurs et des résultats d'analyse de sentiment associés.
-
-**A déterminer le besoin**
 - Historique des conversations avec les résultats d'analyse de sentiment archivés.
 
 **3.2. Analyse de Sentiment**
