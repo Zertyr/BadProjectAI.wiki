@@ -9,6 +9,8 @@ Le projet "BadProjectAI" vise à développer une application web utilisant le fr
 - Créer une plateforme web interactive permettant aux utilisateurs de communiquer via un chat.
 - Intégrer l'outil VADER pour analyser le sentiment des messages textuels des utilisateurs et déterminer leur humeur.
 - Afficher les résultats de l'analyse de sentiment dans le chat en temps réel.
+
+**A déterminer le besoin**
 - Permettre aux utilisateurs de visualiser leur historique de conversation et les résultats d'analyse de sentiment associés.
 
 **3. Fonctionnalités principales**
@@ -18,6 +20,8 @@ Le projet "BadProjectAI" vise à développer une application web utilisant le fr
 - Authentification des utilisateurs (inscription, connexion).
 - Interface de chat conviviale permettant aux utilisateurs de saisir et d'envoyer des messages.
 - Affichage en temps réel des messages envoyés par les utilisateurs et des résultats d'analyse de sentiment associés.
+
+**A déterminer le besoin**
 - Historique des conversations avec les résultats d'analyse de sentiment archivés.
 
 **3.2. Analyse de Sentiment**
@@ -26,6 +30,7 @@ Le projet "BadProjectAI" vise à développer une application web utilisant le fr
 - Traitement des messages entrants en temps réel pour évaluer le sentiment.
 - Attribution d'une polarité (positive, négative, neutre) à chaque message en fonction de l'analyse de sentiment.
 
+**A déterminer le besoin**
 **3.3. Gestion des Utilisateurs**
 
 - Authentification des utilisateurs avec gestion des sessions.
@@ -50,12 +55,12 @@ Le projet "BadProjectAI" vise à développer une application web utilisant le fr
 - Code source complet de l'application.
 - Documentation détaillée du code, y compris les instructions d'installation et de déploiement.
 - Test unitaire pour garantir la fiabilité et la stabilité de l'application.
-- Rapport final décrivant les fonctionnalités implémentées, les défis rencontrés et les perspectives d'amélioration.
 
 **7. Calendrier et Budget**
 
-- Le projet sera réalisé sur une période de [X mois/semaines].
-- Le budget alloué pour le projet est de [montant].
+- Le projet sera réalisé sur une période de 3 mois soit 6 jours hommes x 3 = 18 jours hommes.
+- Le budget alloué pour le projet est de 0€.
+- Le budget théorique est de 12.45€ * 134h = 1668,3€ pour une équipe de 3 développeurs en Alternance a cela s'ajoute 3 PC portable d'une valeur de 899€ TTC ce qui nous donne un total de 2157.6€ en soustrayant la TVA.
 
 **8. Responsabilités**
 
